@@ -1,0 +1,6 @@
+# Local editor and OS metadata
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.vscode/*.local.json
+Thumbs.db
+.DS_Store

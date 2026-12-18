@@ -1,0 +1,16 @@
+# Project Planning Practice
+
+> Tình huống hư cấu. Vai trò, ngân sách, thời gian và số liệu đều là giả định phục vụ học tập.
+
+Vẽ network, lập WBS, gán capacity QA, thêm 3 risk có trigger và contingency.
+
+- [ ] Đọc [Case Study](case-study.md) và ghi assumptions.
+- [ ] Tạo WBS, schedule, budget, Risk Register và Communication Plan.
+- [ ] Ghi một quyết định, owner và evidence.
+- [ ] Tự review theo rubric và sửa một điểm yếu.
+
+## Review Rubric
+
+Chấm 0–2 mỗi tiêu chí. 0 thiếu, 1 có nhưng cần bổ sung, 2 đủ và kiểm tra được. Kiểm tra ① đúng khái niệm ② data/evidence ③ owner và deadline ④ trade-off. Mục tiêu học cá nhân 6/8.
+
+[Planning workspace](../06-capstone-project/02-planning/README.md) · [Template Library](../07-templates/README.md)
